@@ -1,6 +1,6 @@
 # DevPulse AI
 
-DevPulse AI is a workspace for a developer activity dashboard and small AI experiments that turn project signals into useful insights.
+DevPulse AI is a workspace for a developer activity dashboard and small AI experiments that turn project signals into useful insights. One planned lab explores generative AI for code generation.
 
 ## Planned stack
 
