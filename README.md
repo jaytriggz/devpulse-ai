@@ -10,4 +10,4 @@ DevPulse AI is a workspace for a developer activity dashboard and small AI exper
 
 ## Local run plan
 
-This is the project scaffold; there is no runnable app yet. After the client and server are added, run `npm install` and `npm run dev` in each folder. Use a Python virtual environment in `labs/` when experiments are added. Store local secrets in `.env` files, which Git ignores.
+The server now runs locally: from `server/`, run `npm install` and `npm run dev`, then visit `http://localhost:3001/health`. See `server/README.md` for details. The client and labs are still placeholders. Store local secrets in `.env` files, which Git ignores.
